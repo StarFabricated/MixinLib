@@ -3,6 +3,6 @@ package io.github.starfabricated.mixinbootstrap.api.post;
 
 import java.util.List;
 
-public interface IMixinModAPI {
+public interface IMixinLibModAPI {
    List<IMixinLibEntrypointPlugin> getActiveEntrypointPlugins();
 }

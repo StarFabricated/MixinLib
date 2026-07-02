@@ -1,14 +1,14 @@
 package io.github.starfabricated.mixinbootstrap;
 
 import io.github.starfabricated.mixinbootstrap.api.post.IMixinLibEntrypointPlugin;
-import io.github.starfabricated.mixinbootstrap.api.post.IMixinModAPI;
+import io.github.starfabricated.mixinbootstrap.api.post.IMixinLibModAPI;
 
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 
 
-public class MixinModAPI implements IMixinModAPI {
+public class MixinModAPI implements IMixinLibModAPI {
 
     private static final List<IMixinLibEntrypointPlugin> activeEntrypointPlugins = new ArrayList<>();
 

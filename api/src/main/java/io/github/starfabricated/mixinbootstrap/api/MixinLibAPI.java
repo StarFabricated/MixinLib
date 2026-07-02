@@ -1,7 +1,7 @@
 package io.github.starfabricated.mixinbootstrap.api;
 
-import io.github.starfabricated.mixinbootstrap.api.post.IMixinModAPI;
-import io.github.starfabricated.mixinbootstrap.api.pre.IMixinAgentAPI;
+import io.github.starfabricated.mixinbootstrap.api.post.IMixinLibModAPI;
+import io.github.starfabricated.mixinbootstrap.api.pre.IMixinLibAgentAPI;
 import lombok.Setter;
 import lombok.experimental.UtilityClass;
 
@@ -9,9 +9,9 @@ import lombok.experimental.UtilityClass;
 public class MixinLibAPI {
 
     @Setter
-    private static IMixinAgentAPI agentAPI;
+    private static IMixinLibAgentAPI agentAPI;
     @Setter
-    private static IMixinModAPI modAPI;
+    private static IMixinLibModAPI modAPI;
 
 
     public static boolean isAgentLoaded(){
@@ -22,11 +22,11 @@ public class MixinLibAPI {
         return modAPI != null;
     }
 
-    public static IMixinAgentAPI getMixinAgentAPI() {
+    public static IMixinLibAgentAPI getMixinAgentAPI() {
         return agentAPI;
     }
 
-    public static IMixinModAPI getMixinModAPI() {
+    public static IMixinLibModAPI getMixinModAPI() {
         return modAPI;
     }
 
