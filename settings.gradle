@@ -1,0 +1,2 @@
+rootProject.name = mod_id
+include 'agent','api'

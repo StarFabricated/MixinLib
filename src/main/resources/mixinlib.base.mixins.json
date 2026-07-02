@@ -1,0 +1,8 @@
+{
+  "minVersion": "0.8",
+  "package": "io.github.starfabricated.mixinbootstrap.mixin",
+  "compatibilityLevel": "JAVA_16",
+  "mixins": [
+    "StarfarerLauncherMixin"
+  ]
+}
